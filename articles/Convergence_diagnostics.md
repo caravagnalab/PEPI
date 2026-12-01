@@ -6,11 +6,8 @@ library(PEPI)
 library(cmdstanr)
 #> This is cmdstanr version 0.8.0
 #> - CmdStanR documentation and vignettes: mc-stan.org/cmdstanr
-#> - CmdStan path: /home/runner/.cmdstan/cmdstan-2.35.0
-#> - CmdStan version: 2.35.0
-#> 
-#> A newer version of CmdStan is available. See ?install_cmdstan() to install it.
-#> To disable this check set option or environment variable cmdstanr_no_ver_check=TRUE.
+#> - CmdStan path: /home/runner/.cmdstan/cmdstan-2.40.0
+#> - CmdStan version: 2.40.0
 library(bayesplot)
 #> This is bayesplot version 1.17.0
 #> - Online documentation and vignettes at mc-stan.org/bayesplot

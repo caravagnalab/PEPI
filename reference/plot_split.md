@@ -38,7 +38,7 @@ A ggplot object.
 ``` r
 # \donttest{
 source(system.file("examples", "fit_example.R", package = "PEPI"))
-#> CmdStan path set to: /home/runner/.cmdstan/cmdstan-2.35.0
+#> CmdStan path set to: /home/runner/.cmdstan/cmdstan-2.40.0
 #> Init values were only set for a subset of parameters. 
 #> Missing init values for the following parameters:
 #>  - chain 1: lambda_n, s_epi, omega_n_wt, bc_wt, U_wt, W_wt, tmrca, t_clade_wt, bc_clade_wt, s_driver, t_driver, bc_driver, U_driver, W_driver, s_driver_n, t_driver_n, bc_driver_n, s_driver_p, t_driver_p, bc_driver_p, s_dc, delta_t_dc, bc_driver_dc, bc_clade_dc, U_dc, W_dc, omega_p_dc, omega_n_dc, omega_n_driver, kappa, sigma_count
@@ -49,118 +49,118 @@ source(system.file("examples", "fit_example.R", package = "PEPI"))
 #> 
 #> Chain 1 Iteration:    1 / 1200 [  0%]  (Warmup) 
 #> Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 1 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 647, column 0 to column 44)
+#> Chain 1 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 647, column 0 to column 44)
 #> Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 1 
 #> Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 1 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 647, column 0 to column 44)
+#> Chain 1 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 647, column 0 to column 44)
 #> Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 1 
 #> Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 1 Exception: gamma_lpdf: Random variable is 0, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 652, column 0 to column 42)
+#> Chain 1 Exception: gamma_lpdf: Random variable is 0, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 652, column 0 to column 42)
 #> Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 1 
 #> Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 1 Exception: gamma_lpdf: Random variable is 0, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 652, column 0 to column 42)
+#> Chain 1 Exception: gamma_lpdf: Random variable is 0, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 652, column 0 to column 42)
 #> Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 1 
 #> Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 1 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 675, column 2 to line 677, column 4)
+#> Chain 1 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 675, column 2 to line 677, column 4)
 #> Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 1 
 #> Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 1 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 675, column 2 to line 677, column 4)
+#> Chain 1 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 675, column 2 to line 677, column 4)
 #> Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 1 
 #> Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 1 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 647, column 0 to column 44)
+#> Chain 1 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 647, column 0 to column 44)
 #> Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 1 
 #> Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 1 Exception: gamma_lpdf: Random variable is 0, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 652, column 0 to column 42)
+#> Chain 1 Exception: gamma_lpdf: Random variable is 0, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 652, column 0 to column 42)
 #> Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 1 
 #> Chain 2 Iteration:    1 / 1200 [  0%]  (Warmup) 
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 647, column 0 to column 44)
+#> Chain 2 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 647, column 0 to column 44)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2 
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 647, column 0 to column 44)
+#> Chain 2 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 647, column 0 to column 44)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2 
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 675, column 2 to line 677, column 4)
+#> Chain 2 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 675, column 2 to line 677, column 4)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2 
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 675, column 2 to line 677, column 4)
+#> Chain 2 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 675, column 2 to line 677, column 4)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2 
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 675, column 2 to line 677, column 4)
+#> Chain 2 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 675, column 2 to line 677, column 4)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2 
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 675, column 2 to line 677, column 4)
+#> Chain 2 Exception: beta_proportion_lpdf: Location parameter is -nan, but must be positive! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 675, column 2 to line 677, column 4)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2 
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 647, column 0 to column 44)
+#> Chain 2 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 647, column 0 to column 44)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2 
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/RtmpV3lTu8/model-346a46e9ced7.stan', line 647, column 0 to column 44)
+#> Chain 2 Exception: gamma_lpdf: Random variable is inf, but must be positive finite! (in '/tmp/Rtmpjy1c6S/model-1d606f306890.stan', line 647, column 0 to column 44)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2 
 #> Chain 1 Iteration:  100 / 1200 [  8%]  (Warmup) 
 #> Chain 2 Iteration:  100 / 1200 [  8%]  (Warmup) 
-#> Chain 1 Iteration:  200 / 1200 [ 16%]  (Warmup) 
-#> Chain 1 Iteration:  300 / 1200 [ 25%]  (Warmup) 
 #> Chain 2 Iteration:  200 / 1200 [ 16%]  (Warmup) 
-#> Chain 1 Iteration:  400 / 1200 [ 33%]  (Warmup) 
+#> Chain 1 Iteration:  200 / 1200 [ 16%]  (Warmup) 
 #> Chain 2 Iteration:  300 / 1200 [ 25%]  (Warmup) 
+#> Chain 1 Iteration:  300 / 1200 [ 25%]  (Warmup) 
 #> Chain 2 Iteration:  400 / 1200 [ 33%]  (Warmup) 
-#> Chain 1 Iteration:  500 / 1200 [ 41%]  (Warmup) 
+#> Chain 1 Iteration:  400 / 1200 [ 33%]  (Warmup) 
 #> Chain 2 Iteration:  500 / 1200 [ 41%]  (Warmup) 
-#> Chain 1 Iteration:  600 / 1200 [ 50%]  (Warmup) 
 #> Chain 2 Iteration:  600 / 1200 [ 50%]  (Warmup) 
-#> Chain 1 Iteration:  700 / 1200 [ 58%]  (Warmup) 
-#> Chain 1 Iteration:  800 / 1200 [ 66%]  (Warmup) 
+#> Chain 1 Iteration:  500 / 1200 [ 41%]  (Warmup) 
 #> Chain 2 Iteration:  700 / 1200 [ 58%]  (Warmup) 
+#> Chain 1 Iteration:  600 / 1200 [ 50%]  (Warmup) 
 #> Chain 2 Iteration:  800 / 1200 [ 66%]  (Warmup) 
-#> Chain 1 Iteration:  900 / 1200 [ 75%]  (Warmup) 
+#> Chain 1 Iteration:  700 / 1200 [ 58%]  (Warmup) 
 #> Chain 2 Iteration:  900 / 1200 [ 75%]  (Warmup) 
-#> Chain 1 Iteration: 1000 / 1200 [ 83%]  (Warmup) 
-#> Chain 1 Iteration: 1001 / 1200 [ 83%]  (Sampling) 
-#> Chain 1 Iteration: 1100 / 1200 [ 91%]  (Sampling) 
+#> Chain 1 Iteration:  800 / 1200 [ 66%]  (Warmup) 
+#> Chain 1 Iteration:  900 / 1200 [ 75%]  (Warmup) 
 #> Chain 2 Iteration: 1000 / 1200 [ 83%]  (Warmup) 
 #> Chain 2 Iteration: 1001 / 1200 [ 83%]  (Sampling) 
-#> Chain 1 Iteration: 1200 / 1200 [100%]  (Sampling) 
-#> Chain 1 finished in 14.4 seconds.
+#> Chain 1 Iteration: 1000 / 1200 [ 83%]  (Warmup) 
+#> Chain 1 Iteration: 1001 / 1200 [ 83%]  (Sampling) 
 #> Chain 2 Iteration: 1100 / 1200 [ 91%]  (Sampling) 
+#> Chain 1 Iteration: 1100 / 1200 [ 91%]  (Sampling) 
 #> Chain 2 Iteration: 1200 / 1200 [100%]  (Sampling) 
-#> Chain 2 finished in 16.5 seconds.
+#> Chain 2 finished in 14.5 seconds.
+#> Chain 1 Iteration: 1200 / 1200 [100%]  (Sampling) 
+#> Chain 1 finished in 14.7 seconds.
 #> 
 #> Both chains finished successfully.
-#> Mean chain execution time: 15.5 seconds.
-#> Total execution time: 16.6 seconds.
+#> Mean chain execution time: 14.6 seconds.
+#> Total execution time: 14.8 seconds.
 #> 
 plot_split(x)
 
