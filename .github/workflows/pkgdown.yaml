@@ -39,12 +39,11 @@ jobs:
         with:
           extra-packages: any::pkgdown, local::.
           needs: website
-          repos: https://mc-stan.org/r-packages/,https://cloud.r-project.org
 
       - name: Build Cmdstan
         run: |
           cmdstanr::check_cmdstan_toolchain(fix = TRUE)
-          cmdstanr::install_cmdstan(version = "2.35.0", cores = parallel::detectCores())
+          cmdstanr::install_cmdstan(version = "2.40.0", cores = min(2L, parallel::detectCores()))
         shell: Rscript {0}
 
       - name: Deploy package
