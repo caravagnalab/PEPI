@@ -1,22 +1,23 @@
 url: https://caravagnalab.github.io/PEPI/
-
 template:
   bootstrap: 5
   bootswatch: simplex
-
 authors:
   Giulio Caravagna:
     href: https://www.caravagnalab.org/
-
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb
 articles:
 - title: Articles
-  navbar: ~
+  navbar: null
   contents:
   - articles/Model_notation
   - articles/Data_generation
   - articles/Multirates_inference
   - articles/Convergence_diagnostics
-
 reference:
 - title: Input & data construction
   desc: Functions to validate a multirates input and build the corresponding Stan data list.
@@ -24,19 +25,16 @@ reference:
   - init_multirates
   - check_input_multirates
   - build_stan_data_multirates
-
 - title: Fitting
   desc: Fit the unified multirates model with Hamiltonian Monte Carlo.
   contents:
   - fit_multirates
-
 - title: Getters
   desc: Functions to extract posterior draws and posterior predictive trajectories from a fit.
   contents:
   - get_posterior_multirates
   - get_predicted_trajectories
   - get_init_values
-
 - title: Inference plots
   desc: Prior vs posterior distributions and posterior predictive checks.
   contents:
@@ -46,7 +44,6 @@ reference:
   - plot_counts
   - plot_split
   - plot_ccf
-
 - title: Convergence diagnostics
   desc: Thin bayesplot wrappers for the MCMC fit returned by `fit_multirates()`.
   contents:
@@ -59,3 +56,48 @@ reference:
   - plot_energy
   - plot_treedepth
   - plot_pairs
+destination: docs
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/PEPI/issues)'
+      lab_status:
+        title: Development status
+        text: '[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+
+
+          [![pkgdown](https://github.com/caravagnalab/PEPI/actions/workflows/pkgdown.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/PEPI/actions/workflows/pkgdown.yaml)
+
+
+          [![R CMD check](https://github.com/caravagnalab/PEPI/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/PEPI/actions/workflows/R-CMD-check.yaml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/Model_notation.html
+    news:
+      text: Changelog
+      href: news/index.html

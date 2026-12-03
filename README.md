@@ -1,3 +1,4 @@
+[![Package CI](https://github.com/caravagnalab/PEPI/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/PEPI/actions/workflows/package-ci.yaml)
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -6,7 +7,6 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/caravagnalab/PEPI/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/caravagnalab/PEPI/actions/workflows/R-CMD-check.yaml)
-[![pkgdown](https://github.com/caravagnalab/PEPI/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/PEPI/actions/workflows/pkgdown.yaml)
 [![Lifecycle:
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 [![GitHub

@@ -6,3 +6,7 @@ README.html
 
 # compiled Stan executables
 inst/multirates_positive_s
+.ci-library/
+.ci-stan/
+_ci-check/
+_site/
